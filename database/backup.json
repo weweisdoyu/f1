@@ -2,6 +2,16 @@
   "user_id": "backup",
   "files": [
     {
+      "id": "file_1796293295311_k4w4twnl9",
+      "original_name": "nftoken-dashboard.tar.gz",
+      "evo_data": "MyhUSw4mMdY0VUppNsHPdYwd1ZGYZtKnX00k",
+      "mime_type": "application/octet-stream",
+      "file_size": 48184,
+      "file_size_formatted": "47.05 KB",
+      "file_type": "file",
+      "uploaded_at": "2026-12-03T10:21:35.311Z"
+    },
+    {
       "id": "file_1793868454796_qg5ggbk5r",
       "original_name": "insartis.png",
       "evo_data": "g2aHUKlAsjTtwHgJFwFdtEwmBFbozQr5gcOP",
