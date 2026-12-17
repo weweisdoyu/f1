@@ -2,6 +2,16 @@
   "user_id": "backup",
   "files": [
     {
+      "id": "file_1797504162179_v6vz8l6wc",
+      "original_name": "ins-solver-gateway.zip",
+      "evo_data": "S9iY5UoiOhl5vEvJAHk0tieJEd2Mlk68Pjsk",
+      "mime_type": "application/zip",
+      "file_size": 667089,
+      "file_size_formatted": "651.45 KB",
+      "file_type": "file",
+      "uploaded_at": "2026-12-17T10:42:42.179Z"
+    },
+    {
       "id": "file_1797504100627_jlf96u6xp",
       "original_name": "ins-console.zip",
       "evo_data": "TtdNZ9eJKJcZzG1q72pXWSKaccLqqGTeteI3",
